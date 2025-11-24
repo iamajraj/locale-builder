@@ -1,0 +1,52 @@
+{
+  "name": "locale-builder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "bin": {
+    "locale-builder": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "jest",
+    "dev": "ts-node src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "i18n",
+    "translation",
+    "cli",
+    "automation",
+    "google-translate",
+    "locale",
+    "json",
+    "yaml",
+    "typescript"
+  ],
+  "author": "Muhammad Raj",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/commander": "^2.12.0",
+    "@types/jest": "^30.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.47.0",
+    "@typescript-eslint/parser": "^8.47.0",
+    "eslint": "^9.39.1",
+    "jest": "^30.2.0",
+    "prettier": "^3.6.2",
+    "ts-jest": "^29.4.5"
+  },
+  "dependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^24.10.1",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.2",
+    "google-translate-api-x": "^10.7.2",
+    "js-yaml": "^4.1.1"
+  }
+}

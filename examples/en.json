@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "My App",
+    "welcome": "Welcome to my app",
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "new_key": "This is a new value"
+  },
+  "errors": {
+    "required": "This field is required"
+  }
+}
